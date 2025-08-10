@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaMotors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/128/1455/1455324.png" type="image/x-icon">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="spinner-container">
+            <i class="fas fa-cog spinner-icon"></i>
+            <div class="spinner-text">Loading MetaMotors...</div>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">🚗 MetaMotors</div>
+        <nav aria-label="Main Navigation">
+            <a href="#story">Story</a>
+            <a href="#gallery">NFT Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>MetaMotors Universe</h1>
+            <p>Futuristic rides. Limitless speed. Collect the legends. The Nfts for YOU 🫵</p>
+            <a href="#gallery" class="btn">View Collection</a>
+        </section>
+
+        <section id="story" class="story">
+            <h2>The MetaMotors Legend</h2>
+            <p>
+                In the year 2089, racing isn’t just a sport — it’s survival. 
+                Each MetaMotors car is a unique masterpiece, forged with quantum engineering 
+                and built to conquer the neon tracks of the future.
+            </p>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <h2>Featured NFTs</h2>
+            <div class="nft-grid">
+                <article class="nft-card">
+                    <a href="https://opensea.io/item/ethereum/0x1add38e33db1310f8ac737dad83e3d6c4a5c36e3/2" target="_blank"><img src="images/car1.png" alt="NFT of Crimson Bolt, a futuristic car with a crimson and neon pink design."></a>
+                    <h3>Crimson Bolt</h3>
+                    <p>0-500 mph in 3 seconds. Powered by plasma storms.</p>
+                </article>
+                <article class="nft-card">
+                    <a href="https://opensea.io/item/ethereum/0x1add38e33db1310f8ac737dad83e3d6c4a5c36e3/2"  target="_blank"><img src="images/neon-car.png" alt="NFT of Neon Phantom, a stealthy car with neon green accents on a dark background."></a>
+                    <h3>Neon Phantom</h3>
+                    <p>Invisible at night. Strikes without warning.</p>
+                </article>
+                <article class="nft-card">
+                   <a href="https://opensea.io/item/ethereum/0x1add38e33db1310f8ac737dad83e3d6c4a5c36e3/2"  target="_blank"> <img src="images/truck-tank.png" alt="NFT of Thunder Tank, a heavy, unstoppable, battle-ready vehicle."></a>
+                    <h3>Thunder Tank</h3>
+                    <p>Heavy, unstoppable, and battle-ready.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Join the Race</h2>
+            <p>Follow us for the next drop:</p>
+            <div class="social-links">
+                <a href="#">X (Twitter)</a>
+                <a href="#">Facebook</a>
+                <a href="#">OpenSea</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 MetaMotors. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            preloader.classList.add('fade-out');
+            setTimeout(() => {
+                preloader.style.display = 'none';
+            }, 1000); // Wait for the animation to finish (1s) before hiding
+        });
+    </script>
+</body>
+</html>
